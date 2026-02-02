@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Will you be my Valentine Harshita?</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- confetti lib -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <main class="card" role="main">
+    <img class="art" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzhhdGt2YmQ4dXVxYXNwdTdybWJ4dTFoNmp5MTIydG1tMzZxcHVtZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eNTxLwTGW7E64/giphy.gif" alt="art" aria-hidden="true" />
+
+    <h1 id="title">Will you be my Valentine Harshita?</h1>
+
+    <section class="button-zone" id="zone" aria-labelledby="title">
+      <button id="yesBtn" class="btn btn-yes">Yes</button>
+      <button id="noBtn" class="btn btn-no" aria-label="No (playful)" tabindex="0">No</button>
+    </section>
+
+    <p class="hint" id="hint">(Hint: try to catch and click on No button 😈)</p>
+
+    <section class="result" id="result" aria-live="polite">
+      <h2>YAY! 🎉</h2>
+      <img class="fireworks" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3Y1dDV6cWU1MzI5Ymx5ZW5mbjYzNmRxNGV0NWdtcTB5anVzemIzZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UmnWEKDFoPmcZHmwFl/giphy.gif" alt="Fireworks animation">
+      <p class="thanks">Thanks for making my day 💖</p>
+    </section>
+
+    <!-- GIFT PROMPT (shown after Yes) -->
+    <section class="gift-prompt" id="giftPrompt" hidden>
+      <h3>Do you want a gift?</h3>
+      <img class="gift-gif" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdm1hYW94ZWNoeWd1ZnJndnZoaDFsajB2emd5ajJsazlqOGdlbXU3eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UO5elnTqo4vSg/giphy.gif" alt="Gift gif" />
+      <div class="gift-actions">
+        <button id="openGiftBtn" class="btn btn-yes">Click to open gift</button>
+      </div>
+    </section>
+
+    <!-- FULLSCREEN GIFT OVERLAY -->
+    <div id="giftOverlay" class="gift-overlay" hidden aria-hidden="true">
+      <img id="giftOverlayImg" src="" alt="Gift" />
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
